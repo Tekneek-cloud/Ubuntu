@@ -1,4 +1,4 @@
-echo "# Ubuntu" >> README.md
+echo "Bang >> README.md
 git init
 git add README.md
 git commit -m "first commit"
